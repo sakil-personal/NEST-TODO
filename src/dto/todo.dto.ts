@@ -2,12 +2,12 @@ import { IsBoolean, IsNotEmpty, IsNumber, IsString } from 'class-validator';
 
 export class TodoDto {
   @IsNumber()
-  id: number;
+  id!: number;
 
   @IsString()
   @IsNotEmpty()
-  title: string;
+  title!: string;
 
   @IsBoolean()
-  complete?: boolean;
+  complete!: boolean;
 }

@@ -2,9 +2,9 @@ import { IsBoolean, IsOptional, IsString } from 'class-validator';
 
 export class CreateTodoDto {
   @IsString()
-  title: string;
+  title!: string;
 
   @IsOptional()
   @IsBoolean()
-  complete?: boolean;
+  complete!: boolean;
 }
